@@ -1,0 +1,88 @@
+import type { EvaluatorPreset, IndianCity } from "./types";
+
+export const POPULAR_INDIAN_CITIES: IndianCity[] = [
+  { name: "New Delhi", state: "Delhi", latitude: 28.6139, longitude: 77.209 },
+  { name: "Noida", state: "Uttar Pradesh", latitude: 28.5355, longitude: 77.391 },
+  { name: "Gurugram", state: "Haryana", latitude: 28.4595, longitude: 77.0266 },
+  { name: "Mumbai", state: "Maharashtra", latitude: 19.076, longitude: 72.8777 },
+  { name: "Kolkata", state: "West Bengal", latitude: 22.5726, longitude: 88.3639 },
+  { name: "Bengaluru", state: "Karnataka", latitude: 12.9716, longitude: 77.5946 },
+  { name: "Lucknow", state: "Uttar Pradesh", latitude: 26.8467, longitude: 80.9462 },
+  { name: "Patna", state: "Bihar", latitude: 25.5941, longitude: 85.1376 },
+  { name: "Pune", state: "Maharashtra", latitude: 18.5204, longitude: 73.8567 },
+  { name: "Chennai", state: "Tamil Nadu", latitude: 13.0827, longitude: 80.2707 },
+  { name: "Hyderabad", state: "Telangana", latitude: 17.385, longitude: 78.4867 },
+  { name: "Ahmedabad", state: "Gujarat", latitude: 23.0225, longitude: 72.5714 },
+];
+
+export const EVALUATOR_PRESETS: EvaluatorPreset[] = [
+  {
+    id: "delhi-family",
+    title: "Delhi Family",
+    subtitle: "School run + evening play planning with indoor purifier",
+    city: POPULAR_INDIAN_CITIES[0],
+    profile: {
+      persona: "family_kids",
+      householdSize: 4,
+      hasYoungChildren: true,
+      hasSeniorsOrAsthma: false,
+      commuteMode: "car_solo",
+      commuteDistanceKm: 12,
+      hasAirPurifier: true,
+      cookingFuel: "lpg_png",
+      notes: "Children aged 6 and 9 usually play outdoors around 5 PM; groceries done separately.",
+    },
+  },
+  {
+    id: "noida-commuter",
+    title: "Noida Commuter",
+    subtitle: "18 km daily peak-hour commute, no indoor purifier",
+    city: POPULAR_INDIAN_CITIES[1],
+    profile: {
+      persona: "commuter",
+      householdSize: 2,
+      hasYoungChildren: false,
+      hasSeniorsOrAsthma: false,
+      commuteMode: "two_wheeler",
+      commuteDistanceKm: 18,
+      hasAirPurifier: false,
+      cookingFuel: "lpg_png",
+      notes: "Leaves at 8:30 AM and returns at 7:00 PM; looking for safer commute & low-cost home hacks.",
+    },
+  },
+  {
+    id: "kolkata-senior",
+    title: "Kolkata Senior",
+    subtitle: "Elderly parents with mild asthma & morning walk routine",
+    city: POPULAR_INDIAN_CITIES[4],
+    profile: {
+      persona: "senior_care",
+      householdSize: 3,
+      hasYoungChildren: false,
+      hasSeniorsOrAsthma: true,
+      commuteMode: "work_from_home",
+      commuteDistanceKm: 0,
+      hasAirPurifier: false,
+      cookingFuel: "lpg_png",
+      notes: "Parents walk at 6:30 AM daily; ground-floor apartment near main road.",
+    },
+  },
+  {
+    id: "mumbai-student",
+    title: "Mumbai Student",
+    subtitle: "Outdoor sports practice + public transit commute",
+    city: POPULAR_INDIAN_CITIES[3],
+    profile: {
+      persona: "student_active",
+      householdSize: 1,
+      hasYoungChildren: false,
+      hasSeniorsOrAsthma: false,
+      commuteMode: "public_transit",
+      commuteDistanceKm: 9,
+      hasAirPurifier: false,
+      cookingFuel: "electric_induction",
+      notes: "Plays football 3 evenings a week; sleeps with windows open.",
+    },
+  },
+];
+
